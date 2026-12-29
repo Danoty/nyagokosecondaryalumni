@@ -123,7 +123,7 @@ year.max=new Date().getFullYear()
 form.oninput=()=>{$('#personal h3').textContent=name.value||'Your name';$('#personal span').textContent='Class of '+(year.value||'—')}
 if(cfg.registrationURL)$('#join button').textContent='Continue to registration ↗'
 form.onsubmit=e=>{e.preventDefault();if(cfg.registrationURL){location.assign(cfg.registrationURL);return}
-draft('I would like to join Nyagoko Secondary School Alumni.\nName: '+name.value+'\nClass of '+year.value+'\nInterest: '+$('#career').value+'\nReply email: '+$('#email').value+'\nPlease send me the registration steps.')}
+draft('I would like to join Nyagoko Secondary School Alumni.\nName: '+name.value+'\nClass of '+year.value+'\nInterest: '+$('#career').value+'\nReply email: '+$('#email').value+'\nI understand the membership fee is KSh 500. Please send the confirmed registration and M-Pesa instructions.')}
 $('#download').onclick=()=>{
 if(!form.reportValidity())return
 let c=document.createElement('canvas');c.width=1200;c.height=700
