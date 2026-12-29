@@ -1,0 +1,91 @@
+*{box-sizing:border-box}
+:root{--ink:#073c36;--lime:#c4ed69;--paper:#fcfbf5;--line:#d2dcd4}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif}
+h1,h2,h3,blockquote{font:normal clamp(42px,4.4vw,82px)/1.04 Georgia,serif;letter-spacing:-.045em;margin:20px 0}
+h3{font-size:30px}p{color:#475e59;font-size:17px;max-width:62ch}
+a,button{font:600 15px "Segoe UI",Arial,sans-serif;color:inherit;text-decoration:none;cursor:pointer;border:none;background:none;padding:0}
+img{display:block;width:100%;object-fit:cover}
+header,footer,.flex,nav,.logo,.controls,.actions{display:flex;align-items:center;gap:18px}
+header,footer,.flex{justify-content:space-between}
+header{padding:0 6%;height:86px;background:white;position:sticky;top:0;z-index:5;box-shadow:0 1px 8px #06292710}
+.logo i{width:66px;height:42px;background:url(0.jpg) center 42%/124px no-repeat}
+.logo{font:bold 25px/1 Georgia;gap:10px}
+.logo small{display:block;font:700 10px Arial;letter-spacing:1.45px;margin-top:5px}
+nav{gap:2.5vw}
+nav a{padding:10px 0;border-bottom:2px solid transparent}
+nav a:hover,nav [aria-current]{border-color:#8cc444;color:#007563}
+.btn{display:inline-flex;align-items:center;gap:22px;padding:15px 23px;border-radius:50px;color:white;background:var(--ink);transition:.2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 5px 15px #06292725}
+.btn b,.link b{font:22px/1 Arial}
+#menu{display:none}
+.hero,.banner{isolation:isolate;position:relative;background:#062f2b;color:white;padding:7vw 7% 32px}
+.hero>img,.banner>img,.hero:before,.banner:before{position:absolute;inset:0;height:100%;width:100%;z-index:-2}
+.hero:before,.banner:before{content:'';z-index:-1;background:linear-gradient(90deg,#032923f7,#042c28bf 39%,#0328210a 86%),linear-gradient(transparent 50%,#041e1be6)}
+.label{display:flex;align-items:center;gap:14px;text-transform:uppercase;font:700 12px Arial;letter-spacing:2.6px}
+.label:before{content:'';width:40px;height:2px;background:#91be45}
+.hero .label,.banner .label,.dark .label,em{color:var(--lime)}
+h1{font-size:clamp(65px,6.6vw,128px);line-height:.98;margin:26px 0}
+.hero p{font:italic clamp(19px,1.7vw,30px) Georgia;color:#fff;margin:22px 0 34px}
+.lime{background:var(--lime);color:var(--ink)}
+.ghost{background:#07272344;border:1px solid #ffffff9c;backdrop-filter:blur(10px)}
+.bar{border-top:1px solid #ffffff55;margin-top:5vw;padding-top:22px}
+.round{border:1px solid #ffffff9c;width:46px;height:46px;border-radius:50%;font:23px Arial}
+.round:hover{background:#ffffff30}
+#number{font:600 13px Arial;letter-spacing:2px}
+#scene{font:italic 19px Georgia}
+section,footer{padding:6.5% 7%}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+.split img{aspect-ratio:1.2;border-radius:6px 75px 6px 6px}
+.link{display:inline-flex;gap:16px;align-items:center;border-bottom:2px solid #88b935;padding:10px 0}
+.dark,footer,dialog{background:var(--ink);color:white}
+.dark p,dialog p,footer p{color:#dae8e1}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:36px}
+article{border-top:1px solid #8ca79c;padding:25px 0}
+article strong{font:italic 24px Georgia;color:#629025}
+.dark strong{color:var(--lime)}
+article p{font-size:16px}
+.banner{padding-block:8vw}
+.banner p{color:white;font-size:19px}
+.strip{background:#e4efd9;text-align:center;padding:4% 7%}
+.strip blockquote{font-size:clamp(30px,3.6vw,64px);font-style:italic}
+.strip small{font:bold 11px Arial;letter-spacing:3px}
+footer{padding-block:38px;flex-wrap:wrap}
+footer span{font:23px Georgia}
+footer a:hover{text-decoration:underline}
+.tile{text-align:left;font:23px Georgia;display:block}
+.tile div{overflow:hidden;border-radius:8px;margin-bottom:16px}
+.tile img{aspect-ratio:1.42;transition:transform .45s}
+.tile:hover img{transform:scale(1.06)}
+.tile b{float:right;font:21px Arial}
+[hidden]{display:none!important}
+.filters{display:flex;gap:10px;flex-wrap:wrap}
+.filters button{border:1px solid #aabbaf;border-radius:25px;padding:10px 17px}
+.filters [aria-pressed=true]{color:white;background:var(--ink)}
+dialog{border:none;border-radius:12px;width:min(95%,1150px);padding:20px}
+dialog::backdrop{background:#021712ed}
+dialog img{object-fit:contain;max-height:62vh;margin:12px 0}
+dialog p{margin:0}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{font:25px Georgia;cursor:pointer}
+form{background:white;border:1px solid var(--line);border-radius:12px;padding:30px}
+input,select,textarea{width:100%;font:16px/1.5 inherit;font-family:inherit;font-size:16px;color:inherit;border:1px solid #afc0b7;padding:12px;border-radius:6px;margin:6px 0 16px;background:#fcfdf9;line-height:1.5}
+label{font-weight:600;font-size:14px}
+textarea{resize:vertical}
+#status{display:block;margin-top:10px}
+.actions{flex-wrap:wrap}
+@media(max-width:980px){
+nav{display:none}nav.open{display:grid;position:absolute;top:100%;left:0;width:100%;background:white;padding:5%}
+#menu{display:block;font-size:25px}header .btn{margin-left:auto}
+.split{grid-template-columns:1fr;gap:32px}.cards{grid-template-columns:1fr 1fr}.hero{padding-top:90px}
+section{padding-block:60px}.bar{margin-top:70px}
+}
+@media(max-width:650px){
+header{height:70px;padding:0 4%;gap:10px}.logo{font-size:19px;gap:5px}.logo small{font-size:8px;letter-spacing:.6px;max-width:126px}.logo i{width:43px;background-size:80px}
+header .btn{padding:11px;font-size:13px}header b{display:none}
+.hero,.banner{padding-inline:6%}.banner{padding-block:60px}.hero>img{object-position:69% center}
+.hero:before,.banner:before{background:linear-gradient(90deg,#022b26df,#0326236b),linear-gradient(transparent,#021d19b8)}
+h1{font-size:11.9vw}.label{font-size:10px;letter-spacing:2px}.actions{gap:9px}.actions .btn{padding:13px 15px;gap:10px;font-size:14px}
+.cards{grid-template-columns:1fr}.bar,.controls{gap:9px}.round{width:38px;height:38px}#scene{font-size:15px;text-align:right;max-width:43%}
+.flex:not(.bar){flex-wrap:wrap}form{padding:18px}.filters button{font-size:13px;padding:9px 12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
